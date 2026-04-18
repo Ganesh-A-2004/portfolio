@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-base text-white font-body antialiased;
+  background-image: radial-gradient(circle at 10% 20%, rgba(79,140,255,0.18), transparent 40%),
+    radial-gradient(circle at 80% 0%, rgba(139,180,255,0.15), transparent 45%);
+}
+
+::selection {
+  background: rgba(79, 140, 255, 0.35);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f1f1f;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
